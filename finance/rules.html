@@ -32,6 +32,9 @@ main{padding-top:54px;padding-bottom:68px;min-height:70vh}.eyebrow{color:var(--g
 </div>
 <h2>Week 15 holiday exception · 16 December 2026</h2>
 <p>Close any qualifying Week 15 position in full at the first available execution strictly after 12:00 Europe/Rome on Wednesday 23 December. Euronext Milan is closed on 24–25 December. <a href="https://www.euronext.com/en/trading/trading-hours-holidays">Euronext trading calendar</a>.</p>
+<h2>Strategy v1.4 · Effective Week 15</h2>
+<p>Approve one buy threshold in the pre-open packet. Buy at the first Monday regular-session trade strictly below that price, including the opening print. If the stock opens at or above the threshold, entry remains eligible through Monday's regular session. A session with no trade below the threshold ends with no trade.</p>
+<p>Use a verified exchange print for the paper entry. If the crossing falls inside a minute, a closing trade below the threshold can provide a labelled proxy. A minute low establishes a crossing and leaves the fill unresolved when a qualifying price and time cannot be attributed.</p>
 </section>
 <section class="section" aria-labelledby="publication"><h2 id="publication">Publication and MAR record</h2><div class="note">
   <p>The weekly issue is published by Monday 09:00 Europe/Rome. Each recommendation states the responsible publisher, completion and publication times, price source and timestamp, current position, intended transaction, methodology, assumptions, risks, conflicts, validity period and planned update frequency.</p>
