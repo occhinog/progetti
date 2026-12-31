@@ -59,7 +59,7 @@ The two are not additive: a URL blocked by `Disallow:` is never fetched, so its 
    | Field  | Meaning                                                        |
    | ------ | -------------------------------------------------------------- |
    | `name` | Button label on the hub page. Free text, shown verbatim.          |
-   | `link` | Folder path, **with trailing slash**. Resolves to its `index.html`. |
+   | `link` | Folder path, **with trailing slash** (resolves to its `index.html`), or the full `https://` URL of a site published from its own repo. |
 
 3. **Commit to `parent`** and push. That is all — the hub picks the project up automatically.
 
